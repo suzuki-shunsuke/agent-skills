@@ -6,6 +6,7 @@ My Agent Skills.
 | Skill | What it does |
 | --- | --- |
 | [create-skill](skills/create-skill/SKILL.md) | Turns an OSS project's documentation into skills, so the documentation and the skills share one body instead of being maintained twice. |
+| [dependabot-comment](skills/dependabot-comment/SKILL.md) | Posts `@dependabot rebase` / `recreate` comments from GitHub Actions through one reusable workflow, so the PAT these comments require cannot be used for anything else. |
 | [dev-flow](skills/dev-flow/SKILL.md) | Runs implementation from design through review to merge, with humans approving only the overview, the specification, and the merge, so pull requests stay understandable and within scope. |
 | [github-app-private-key-aws-kms](skills/github-app-private-key-aws-kms/SKILL.md) | Delegates GitHub App JWT signing to AWS KMS, so the private key never sits in GitHub Secrets. |
 | [github-auto-approve](skills/github-auto-approve/SKILL.md) | Runs auto approve across an organization so that only pull requests genuinely meeting the intended condition get approved. |
